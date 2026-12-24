@@ -1,0 +1,88 @@
+{
+  "skills": [
+    {
+      "id": "frac_meaning",
+      "name": "Fraction meaning (part of a whole)",
+      "prereqs": []
+    },
+    {
+      "id": "dec_place_value",
+      "name": "Decimal place value",
+      "prereqs": []
+    },
+    {
+      "id": "frac_equiv",
+      "name": "Equivalent fractions",
+      "prereqs": [
+        "frac_meaning"
+      ]
+    },
+    {
+      "id": "frac_add_like",
+      "name": "Add/subtract, like denominators",
+      "prereqs": [
+        "frac_meaning"
+      ]
+    },
+    {
+      "id": "frac_multiply",
+      "name": "Multiplying fractions",
+      "prereqs": [
+        "frac_meaning"
+      ]
+    },
+    {
+      "id": "dec_operations",
+      "name": "Decimal operations",
+      "prereqs": [
+        "dec_place_value"
+      ]
+    },
+    {
+      "id": "frac_compare",
+      "name": "Comparing fractions",
+      "prereqs": [
+        "frac_equiv"
+      ]
+    },
+    {
+      "id": "frac_to_dec",
+      "name": "Fraction <-> decimal conversion",
+      "prereqs": [
+        "frac_equiv",
+        "dec_place_value"
+      ]
+    },
+    {
+      "id": "frac_add_unlike",
+      "name": "Add/subtract, unlike denominators",
+      "prereqs": [
+        "frac_equiv",
+        "frac_add_like"
+      ]
+    },
+    {
+      "id": "pct_meaning",
+      "name": "Percent meaning",
+      "prereqs": [
+        "frac_to_dec"
+      ]
+    },
+    {
+      "id": "pct_of_quantity",
+      "name": "Percent of a quantity",
+      "prereqs": [
+        "pct_meaning",
+        "frac_multiply"
+      ]
+    },
+    {
+      "id": "pct_change",
+      "name": "Percent increase/decrease",
+      "prereqs": [
+        "pct_of_quantity",
+        "dec_operations"
+      ]
+    }
+  ]
+}

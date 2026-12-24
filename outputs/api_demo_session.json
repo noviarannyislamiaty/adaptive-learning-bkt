@@ -1,0 +1,687 @@
+{
+  "steps": [
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_meaning-01",
+        "skill": "frac_meaning",
+        "skill_name": "Fraction meaning (part of a whole)",
+        "difficulty": -1.217,
+        "reason": "frontier",
+        "predicted_success": 0.4447
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_meaning-01",
+        "skill": "frac_meaning",
+        "correct": true,
+        "p_known_before": 0.3642,
+        "p_known_after": 0.7689,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_meaning-03",
+        "skill": "frac_meaning",
+        "skill_name": "Fraction meaning (part of a whole)",
+        "difficulty": -0.388,
+        "reason": "frontier",
+        "predicted_success": 0.6853
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_meaning-03",
+        "skill": "frac_meaning",
+        "correct": true,
+        "p_known_before": 0.7689,
+        "p_known_after": 0.964,
+        "mastered": true,
+        "newly_mastered": true
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-01",
+        "skill": "dec_place_value",
+        "skill_name": "Decimal place value",
+        "difficulty": -1.309,
+        "reason": "frontier",
+        "predicted_success": 0.5599
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-01",
+        "skill": "dec_place_value",
+        "correct": false,
+        "p_known_before": 0.3248,
+        "p_known_after": 0.1694,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-02",
+        "skill": "dec_place_value",
+        "skill_name": "Decimal place value",
+        "difficulty": -0.818,
+        "reason": "frontier",
+        "predicted_success": 0.4004
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-02",
+        "skill": "dec_place_value",
+        "correct": false,
+        "p_known_before": 0.1694,
+        "p_known_after": 0.1535,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-03",
+        "skill": "dec_place_value",
+        "skill_name": "Decimal place value",
+        "difficulty": -0.436,
+        "reason": "frontier",
+        "predicted_success": 0.3453
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-03",
+        "skill": "dec_place_value",
+        "correct": true,
+        "p_known_before": 0.1535,
+        "p_known_after": 0.4924,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-04",
+        "skill": "dec_place_value",
+        "skill_name": "Decimal place value",
+        "difficulty": -0.17,
+        "reason": "frontier",
+        "predicted_success": 0.5566
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-04",
+        "skill": "dec_place_value",
+        "correct": true,
+        "p_known_before": 0.4924,
+        "p_known_after": 0.8347,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-12",
+        "skill": "dec_place_value",
+        "skill_name": "Decimal place value",
+        "difficulty": 1.412,
+        "reason": "frontier",
+        "predicted_success": 0.6912
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "dec_place_value-12",
+        "skill": "dec_place_value",
+        "correct": true,
+        "p_known_before": 0.8347,
+        "p_known_after": 0.9803,
+        "mastered": true,
+        "newly_mastered": true
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-01",
+        "skill": "frac_equiv",
+        "skill_name": "Equivalent fractions",
+        "difficulty": -1.369,
+        "reason": "frontier",
+        "predicted_success": 0.5913
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-01",
+        "skill": "frac_equiv",
+        "correct": false,
+        "p_known_before": 0.2986,
+        "p_known_after": 0.1859,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-02",
+        "skill": "frac_equiv",
+        "skill_name": "Equivalent fractions",
+        "difficulty": -1.037,
+        "reason": "frontier",
+        "predicted_success": 0.5189
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-02",
+        "skill": "frac_equiv",
+        "correct": false,
+        "p_known_before": 0.1859,
+        "p_known_after": 0.1677,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-03",
+        "skill": "frac_equiv",
+        "skill_name": "Equivalent fractions",
+        "difficulty": -0.932,
+        "reason": "frontier",
+        "predicted_success": 0.4911
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-03",
+        "skill": "frac_equiv",
+        "correct": true,
+        "p_known_before": 0.1677,
+        "p_known_after": 0.4038,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-04",
+        "skill": "frac_equiv",
+        "skill_name": "Equivalent fractions",
+        "difficulty": -0.916,
+        "reason": "frontier",
+        "predicted_success": 0.6061
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-04",
+        "skill": "frac_equiv",
+        "correct": true,
+        "p_known_before": 0.4038,
+        "p_known_after": 0.6568,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-05",
+        "skill": "frac_equiv",
+        "skill_name": "Equivalent fractions",
+        "difficulty": -0.523,
+        "reason": "frontier",
+        "predicted_success": 0.6939
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-05",
+        "skill": "frac_equiv",
+        "correct": true,
+        "p_known_before": 0.6568,
+        "p_known_after": 0.8582,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-10",
+        "skill": "frac_equiv",
+        "skill_name": "Equivalent fractions",
+        "difficulty": 0.734,
+        "reason": "frontier",
+        "predicted_success": 0.6947
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_equiv-10",
+        "skill": "frac_equiv",
+        "correct": true,
+        "p_known_before": 0.8582,
+        "p_known_after": 0.9688,
+        "mastered": true,
+        "newly_mastered": true
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-01",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": -1.11,
+        "reason": "frontier",
+        "predicted_success": 0.463
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-01",
+        "skill": "frac_add_like",
+        "correct": false,
+        "p_known_before": 0.2509,
+        "p_known_after": 0.1373,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-02",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": -0.819,
+        "reason": "frontier",
+        "predicted_success": 0.3513
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-02",
+        "skill": "frac_add_like",
+        "correct": false,
+        "p_known_before": 0.1373,
+        "p_known_after": 0.1311,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-03",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": -0.635,
+        "reason": "frontier",
+        "predicted_success": 0.3271
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-03",
+        "skill": "frac_add_like",
+        "correct": true,
+        "p_known_before": 0.1311,
+        "p_known_after": 0.4613,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-04",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": -0.563,
+        "reason": "frontier",
+        "predicted_success": 0.5625
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-04",
+        "skill": "frac_add_like",
+        "correct": false,
+        "p_known_before": 0.4613,
+        "p_known_after": 0.1628,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-01",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": -1.11,
+        "reason": "frontier",
+        "predicted_success": 0.4035
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-01",
+        "skill": "frac_add_like",
+        "correct": false,
+        "p_known_before": 0.1628,
+        "p_known_after": 0.1319,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-02",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": -0.819,
+        "reason": "frontier",
+        "predicted_success": 0.3475
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-02",
+        "skill": "frac_add_like",
+        "correct": false,
+        "p_known_before": 0.1319,
+        "p_known_after": 0.1308,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-03",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": -0.635,
+        "reason": "frontier",
+        "predicted_success": 0.3269
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-03",
+        "skill": "frac_add_like",
+        "correct": true,
+        "p_known_before": 0.1308,
+        "p_known_after": 0.4608,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-04",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": -0.563,
+        "reason": "frontier",
+        "predicted_success": 0.5621
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-04",
+        "skill": "frac_add_like",
+        "correct": true,
+        "p_known_before": 0.4608,
+        "p_known_after": 0.8123,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-12",
+        "skill": "frac_add_like",
+        "skill_name": "Add/subtract, like denominators",
+        "difficulty": 0.998,
+        "reason": "frontier",
+        "predicted_success": 0.7577
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_add_like-12",
+        "skill": "frac_add_like",
+        "correct": true,
+        "p_known_before": 0.8123,
+        "p_known_after": 0.9778,
+        "mastered": true,
+        "newly_mastered": true
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_multiply-01",
+        "skill": "frac_multiply",
+        "skill_name": "Multiplying fractions",
+        "difficulty": -1.478,
+        "reason": "frontier",
+        "predicted_success": 0.5762
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_multiply-01",
+        "skill": "frac_multiply",
+        "correct": true,
+        "p_known_before": 0.2505,
+        "p_known_after": 0.5169,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_multiply-05",
+        "skill": "frac_multiply",
+        "skill_name": "Multiplying fractions",
+        "difficulty": -0.9,
+        "reason": "frontier",
+        "predicted_success": 0.6976
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_multiply-05",
+        "skill": "frac_multiply",
+        "correct": true,
+        "p_known_before": 0.5169,
+        "p_known_after": 0.7484,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    },
+    {
+      "next_item": {
+        "student_id": "API0001",
+        "item_id": "frac_multiply-10",
+        "skill": "frac_multiply",
+        "skill_name": "Multiplying fractions",
+        "difficulty": 0.615,
+        "reason": "frontier",
+        "predicted_success": 0.7017
+      },
+      "update": {
+        "student_id": "API0001",
+        "item_id": "frac_multiply-10",
+        "skill": "frac_multiply",
+        "correct": true,
+        "p_known_before": 0.7484,
+        "p_known_after": 0.9389,
+        "mastered": false,
+        "newly_mastered": false
+      }
+    }
+  ],
+  "final_report": {
+    "student_id": "API0001",
+    "items_attempted": 25,
+    "mastery_threshold": 0.95,
+    "n_mastered": 4,
+    "n_skills": 12,
+    "recommended_next": [
+      "frac_multiply",
+      "dec_operations",
+      "frac_compare"
+    ],
+    "skills": [
+      {
+        "skill": "frac_meaning",
+        "name": "Fraction meaning (part of a whole)",
+        "p_known": 0.964,
+        "status": "mastered",
+        "attempts": 2,
+        "correct": 2,
+        "accuracy": 1.0,
+        "prerequisites": []
+      },
+      {
+        "skill": "dec_place_value",
+        "name": "Decimal place value",
+        "p_known": 0.9803,
+        "status": "mastered",
+        "attempts": 5,
+        "correct": 3,
+        "accuracy": 0.6,
+        "prerequisites": []
+      },
+      {
+        "skill": "frac_equiv",
+        "name": "Equivalent fractions",
+        "p_known": 0.9688,
+        "status": "mastered",
+        "attempts": 6,
+        "correct": 4,
+        "accuracy": 0.6667,
+        "prerequisites": [
+          "frac_meaning"
+        ]
+      },
+      {
+        "skill": "frac_add_like",
+        "name": "Add/subtract, like denominators",
+        "p_known": 0.9778,
+        "status": "mastered",
+        "attempts": 9,
+        "correct": 4,
+        "accuracy": 0.4444,
+        "prerequisites": [
+          "frac_meaning"
+        ]
+      },
+      {
+        "skill": "frac_multiply",
+        "name": "Multiplying fractions",
+        "p_known": 0.9389,
+        "status": "in_progress",
+        "attempts": 3,
+        "correct": 3,
+        "accuracy": 1.0,
+        "prerequisites": [
+          "frac_meaning"
+        ]
+      },
+      {
+        "skill": "dec_operations",
+        "name": "Decimal operations",
+        "p_known": 0.3256,
+        "status": "in_progress",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null,
+        "prerequisites": [
+          "dec_place_value"
+        ]
+      },
+      {
+        "skill": "frac_compare",
+        "name": "Comparing fractions",
+        "p_known": 0.1365,
+        "status": "in_progress",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null,
+        "prerequisites": [
+          "frac_equiv"
+        ]
+      },
+      {
+        "skill": "frac_to_dec",
+        "name": "Fraction <-> decimal conversion",
+        "p_known": 0.1339,
+        "status": "in_progress",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null,
+        "prerequisites": [
+          "frac_equiv",
+          "dec_place_value"
+        ]
+      },
+      {
+        "skill": "frac_add_unlike",
+        "name": "Add/subtract, unlike denominators",
+        "p_known": 0.1759,
+        "status": "in_progress",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null,
+        "prerequisites": [
+          "frac_equiv",
+          "frac_add_like"
+        ]
+      },
+      {
+        "skill": "pct_meaning",
+        "name": "Percent meaning",
+        "p_known": 0.0523,
+        "status": "locked",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null,
+        "prerequisites": [
+          "frac_to_dec"
+        ]
+      },
+      {
+        "skill": "pct_of_quantity",
+        "name": "Percent of a quantity",
+        "p_known": 0.0317,
+        "status": "locked",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null,
+        "prerequisites": [
+          "pct_meaning",
+          "frac_multiply"
+        ]
+      },
+      {
+        "skill": "pct_change",
+        "name": "Percent increase/decrease",
+        "p_known": 0.0293,
+        "status": "locked",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null,
+        "prerequisites": [
+          "pct_of_quantity",
+          "dec_operations"
+        ]
+      }
+    ]
+  }
+}

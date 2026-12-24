@@ -1,0 +1,74 @@
+{
+  "frac_meaning": {
+    "p_init": 0.357327,
+    "p_learn": 0.12788,
+    "p_guess": 0.103004,
+    "p_slip": 0.133921
+  },
+  "dec_place_value": {
+    "p_init": 0.290245,
+    "p_learn": 0.160447,
+    "p_guess": 0.212769,
+    "p_slip": 0.076369
+  },
+  "frac_equiv": {
+    "p_init": 0.246492,
+    "p_learn": 0.201186,
+    "p_guess": 0.243297,
+    "p_slip": 0.13919
+  },
+  "frac_add_like": {
+    "p_init": 0.253324,
+    "p_learn": 0.170136,
+    "p_guess": 0.1633,
+    "p_slip": 0.050408
+  },
+  "frac_multiply": {
+    "p_init": 0.251515,
+    "p_learn": 0.291316,
+    "p_guess": 0.225731,
+    "p_slip": 0.103513
+  },
+  "dec_operations": {
+    "p_init": 0.316118,
+    "p_learn": 0.290123,
+    "p_guess": 0.188976,
+    "p_slip": 0.144287
+  },
+  "frac_compare": {
+    "p_init": 0.127664,
+    "p_learn": 0.126078,
+    "p_guess": 0.117784,
+    "p_slip": 0.12612
+  },
+  "frac_to_dec": {
+    "p_init": 0.190278,
+    "p_learn": 0.181532,
+    "p_guess": 0.145003,
+    "p_slip": 0.105105
+  },
+  "frac_add_unlike": {
+    "p_init": 0.15484,
+    "p_learn": 0.201175,
+    "p_guess": 0.183312,
+    "p_slip": 0.061917
+  },
+  "pct_meaning": {
+    "p_init": 0.055668,
+    "p_learn": 0.210819,
+    "p_guess": 0.145595,
+    "p_slip": 0.091784
+  },
+  "pct_of_quantity": {
+    "p_init": 0.03,
+    "p_learn": 0.136796,
+    "p_guess": 0.188199,
+    "p_slip": 0.057406
+  },
+  "pct_change": {
+    "p_init": 0.03,
+    "p_learn": 0.134917,
+    "p_guess": 0.180869,
+    "p_slip": 0.135077
+  }
+}

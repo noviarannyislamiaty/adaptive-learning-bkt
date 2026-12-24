@@ -1,0 +1,68 @@
+{
+  "config": {
+    "n_train_learners": 400,
+    "n_test_learners": 150,
+    "n_sim_learners": 200,
+    "budget": 400,
+    "seed": 42,
+    "fit_method": "em",
+    "n_train_responses": 67014,
+    "n_test_responses": 25392
+  },
+  "prediction": {
+    "bkt_fitted": {
+      "auc": 0.819,
+      "rmse": 0.4061,
+      "accuracy": 0.7648
+    },
+    "majority_global_mean": {
+      "auc": 0.5,
+      "rmse": 0.488,
+      "accuracy": 0.6089
+    },
+    "per_skill_mean": {
+      "auc": 0.6006,
+      "rmse": 0.4806,
+      "accuracy": 0.622
+    },
+    "bkt_true_params_oracle": {
+      "auc": 0.8169,
+      "rmse": 0.4092,
+      "accuracy": 0.7614
+    },
+    "_n_test_responses": 25392
+  },
+  "parameter_recovery": {
+    "mae_p_init": 0.0165,
+    "mae_p_learn": 0.0638,
+    "mae_p_guess": 0.0224,
+    "mae_p_slip": 0.0138
+  },
+  "policy_comparison": {
+    "adaptive_bkt": {
+      "n_learners": 200,
+      "pct_reached_true_mastery": 100.0,
+      "median_items_to_true_mastery_censored": 112.0,
+      "mean_items_to_true_mastery_censored": 115.02,
+      "mean_items_among_reached": 115.02,
+      "mean_items_to_estimated_mastery": 120.805,
+      "false_mastery_flags_per_learner": 0.165,
+      "observed_success_rate": 0.7486
+    },
+    "fixed_sequence": {
+      "n_learners": 200,
+      "pct_reached_true_mastery": 90.0,
+      "median_items_to_true_mastery_censored": 240.5,
+      "mean_items_to_true_mastery_censored": 246.085,
+      "mean_items_among_reached": 228.9833,
+      "mean_items_to_estimated_mastery": 273.8805,
+      "false_mastery_flags_per_learner": 0.395,
+      "observed_success_rate": 0.7931
+    }
+  },
+  "dashboard": {
+    "n_students": 20,
+    "steps": 60,
+    "mean_skills_mastered": 6.8
+  }
+}

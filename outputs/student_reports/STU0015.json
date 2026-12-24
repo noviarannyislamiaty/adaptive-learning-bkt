@@ -1,0 +1,157 @@
+{
+  "student_id": "STU0015",
+  "items_attempted": 60,
+  "mastery_threshold": 0.95,
+  "n_mastered": 6,
+  "n_skills": 12,
+  "recommended_next": [
+    "frac_add_like",
+    "frac_to_dec"
+  ],
+  "skills": [
+    {
+      "skill": "frac_meaning",
+      "name": "Fraction meaning (part of a whole)",
+      "p_known": 0.9986,
+      "status": "mastered",
+      "attempts": 12,
+      "correct": 4,
+      "accuracy": 0.3333,
+      "prerequisites": []
+    },
+    {
+      "skill": "dec_place_value",
+      "name": "Decimal place value",
+      "p_known": 0.9781,
+      "status": "mastered",
+      "attempts": 9,
+      "correct": 5,
+      "accuracy": 0.5556,
+      "prerequisites": []
+    },
+    {
+      "skill": "frac_equiv",
+      "name": "Equivalent fractions",
+      "p_known": 0.9974,
+      "status": "mastered",
+      "attempts": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "prerequisites": [
+        "frac_meaning"
+      ]
+    },
+    {
+      "skill": "frac_add_like",
+      "name": "Add/subtract, like denominators",
+      "p_known": 0.7206,
+      "status": "in_progress",
+      "attempts": 12,
+      "correct": 3,
+      "accuracy": 0.25,
+      "prerequisites": [
+        "frac_meaning"
+      ]
+    },
+    {
+      "skill": "frac_multiply",
+      "name": "Multiplying fractions",
+      "p_known": 0.9856,
+      "status": "mastered",
+      "attempts": 7,
+      "correct": 5,
+      "accuracy": 0.7143,
+      "prerequisites": [
+        "frac_meaning"
+      ]
+    },
+    {
+      "skill": "dec_operations",
+      "name": "Decimal operations",
+      "p_known": 0.9785,
+      "status": "mastered",
+      "attempts": 11,
+      "correct": 4,
+      "accuracy": 0.3636,
+      "prerequisites": [
+        "dec_place_value"
+      ]
+    },
+    {
+      "skill": "frac_compare",
+      "name": "Comparing fractions",
+      "p_known": 0.9947,
+      "status": "mastered",
+      "attempts": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "prerequisites": [
+        "frac_equiv"
+      ]
+    },
+    {
+      "skill": "frac_to_dec",
+      "name": "Fraction <-> decimal conversion",
+      "p_known": 0.1339,
+      "status": "in_progress",
+      "attempts": 0,
+      "correct": 0,
+      "accuracy": null,
+      "prerequisites": [
+        "frac_equiv",
+        "dec_place_value"
+      ]
+    },
+    {
+      "skill": "frac_add_unlike",
+      "name": "Add/subtract, unlike denominators",
+      "p_known": 0.1759,
+      "status": "locked",
+      "attempts": 0,
+      "correct": 0,
+      "accuracy": null,
+      "prerequisites": [
+        "frac_equiv",
+        "frac_add_like"
+      ]
+    },
+    {
+      "skill": "pct_meaning",
+      "name": "Percent meaning",
+      "p_known": 0.0523,
+      "status": "locked",
+      "attempts": 0,
+      "correct": 0,
+      "accuracy": null,
+      "prerequisites": [
+        "frac_to_dec"
+      ]
+    },
+    {
+      "skill": "pct_of_quantity",
+      "name": "Percent of a quantity",
+      "p_known": 0.0317,
+      "status": "locked",
+      "attempts": 0,
+      "correct": 0,
+      "accuracy": null,
+      "prerequisites": [
+        "pct_meaning",
+        "frac_multiply"
+      ]
+    },
+    {
+      "skill": "pct_change",
+      "name": "Percent increase/decrease",
+      "p_known": 0.0293,
+      "status": "locked",
+      "attempts": 0,
+      "correct": 0,
+      "accuracy": null,
+      "prerequisites": [
+        "pct_of_quantity",
+        "dec_operations"
+      ]
+    }
+  ]
+}
